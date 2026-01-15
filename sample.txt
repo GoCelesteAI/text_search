@@ -1,0 +1,10 @@
+Welcome to Rust programming!
+Rust is a systems programming language.
+It focuses on safety and performance.
+Memory safety without garbage collection.
+Rust has zero-cost abstractions.
+The borrow checker prevents data races.
+Learning Rust takes time but it's worth it.
+Rust is used by Mozilla, Microsoft, and more.
+Build reliable and efficient software with Rust.
+Join the Rust community today!
